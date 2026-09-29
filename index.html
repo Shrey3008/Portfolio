@@ -429,7 +429,7 @@
       <div class="hero-stats">
         <div class="stat"><div class="num">2</div><div class="lbl">DATA/SEC INTERNSHIPS</div></div>
         <div class="stat"><div class="num">20+</div><div class="lbl">API ENDPOINTS SECURED</div></div>
-        <div class="stat"><div class="num">80%</div><div class="lbl">DEPLOY SETUP TIME CUT</div></div>
+        <div class="stat"><div class="num">1</div><div class="lbl">COMMAND DEPLOYS</div></div>
         <div class="stat"><div class="num">MS</div><div class="lbl">COMPUTER SCIENCE, 2026</div></div>
       </div>
     </div>
@@ -441,7 +441,7 @@
       <h2 class="section-title reveal">From manufacturing data to production APIs</h2>
       <div class="about-grid">
         <div class="about-text reveal">
-          <p>I finished my <strong>Master of Science in Computer Science</strong> at Roosevelt University in May 2026. I work across <strong>full-stack development</strong>, <strong>data engineering</strong>, and <strong>applied AI</strong> — usually all three on the same project.</p>
+          <p>I finished my <strong>Master of Science in Computer Science</strong> at Roosevelt University in May 2026, after transferring from DePaul University. I work across <strong>full-stack development</strong>, <strong>data engineering</strong>, and <strong>LLM/RAG systems</strong> — usually all three on the same project.</p>
           <p>I started out writing scripts to automate security reviews and building ETL pipelines for a manufacturing team. The work was unglamorous; the results weren't. Reviews that took hours ran in minutes, and production data that had been sitting in spreadsheets turned into dashboards people opened every morning. I've built the same way since: APIs that behave predictably, deployments that reproduce, and front ends that don't need explaining.</p>
           <p>Most recently I built <strong>TalkData</strong>, a platform that answers plain-English questions with SQL and live charts. A RAG-based retrieval pipeline grounds each query in the real database schema, three layers of checks stop it running anything it shouldn't, and a 55-test suite is what proves that rather than my word for it.</p>
         </div>
@@ -472,10 +472,9 @@
               <span class="chip">PHP</span><span class="chip">Bash</span><span class="chip">Power BI</span><span class="chip">Git</span><span class="chip">API Security</span>
             </div>
             <ul>
-              <li>Wrote PHP and Bash scripts to automate routine security checks and daily scans, saving the team 10+ hours per week on user access reviews and cutting scan execution time by 30% across 20+ API endpoints.</li>
-              <li>Developed five KPI dashboards in Power BI to track system uptime and error rates, giving the team real-time visibility into vulnerabilities across 20+ API endpoints.</li>
-              <li>Strengthened data security for 20+ API endpoints by refactoring code and adding unit tests, improving data integrity and reducing unauthorized access risks.</li>
-              <li>Managed version control with Git across team automation projects, contributing 15+ commits and collaborating on shared scripting work.</li>
+              <li>Wrote PHP and Bash scripts to automate routine security checks and daily scans across 20+ API endpoints, taking 10+ hours per week of manual user access review off the team.</li>
+              <li>Surfaced uptime and error-rate regressions across 20+ internal API endpoints through five Power BI monitoring dashboards the team reviewed daily.</li>
+              <li>Closed unauthorized-access paths on existing API integrations by adding targeted integration tests for each gap found during review.</li>
             </ul>
           </div>
         </div>
@@ -492,7 +491,7 @@
               <li>Engineered Airflow ETL pipelines for manufacturing operations data, automating workflows and eliminating 10+ hours of manual processing per week.</li>
               <li>Delivered 5 Tableau dashboards visualizing throughput, downtime, and defect rates, supporting decisions across 3 departments.</li>
               <li>Optimized MySQL queries and schema design, improving critical report performance by 25%.</li>
-              <li>Investigated data inconsistencies in cross-functional reports, improving decision-making reliability by 20% through code refactoring.</li>
+              <li>Traced data inconsistencies in cross-functional reports to their root causes and refactored the transformation logic, eliminating recurring mismatches between department-level totals.</li>
             </ul>
           </div>
         </div>
@@ -511,18 +510,20 @@
               <h3>HN Hiring Trends Dashboard</h3>
               <span class="proj-tag">Data/LLM</span>
             </div>
-            <span class="proj-date">Jun 2026 – Jul 2026 · LLM-Powered Data Pipeline &amp; Analytics</span>
+            <span class="proj-date">Jun 2026 – Present · ETL Pipeline, dbt Warehouse &amp; Analytics Dashboard</span>
             <div class="proj-links">
               <a href="https://github.com/Shrey3008/hn-hiring-dashboard" target="_blank" rel="noopener">GitHub →</a>
               <a href="https://hn-hiring-dashboard-t65sz95fbuk5vjwzcatmtz.streamlit.app/" target="_blank" rel="noopener">Live Demo →</a>
             </div>
             <ul>
               <li>Engineered an end-to-end ETL pipeline ingesting ~12,000 unstructured job posts via the Algolia HN API, parsed into a structured schema with 90%+ field extraction coverage on company and work-mode classification.</li>
+              <li>Migrated the hand-written transformations into 9 dbt models on DuckDB &mdash; 4 staging views and 5 marts &mdash; covered by 50 automated tests for uniqueness, referential integrity, accepted values and range bounds.</li>
+              <li>Integrated a Groq-powered natural language query feature with layered SQL guardrails, then caught and fixed a 3x data accuracy bug in LLM-generated SQL caused by join fan-out &mdash; and encoded it as a dbt test, verified by reintroducing the bug and confirming the test fails on all 3,539 rows.</li>
+              <li>Built a 25-case evaluation harness measuring per-category accuracy, latency and refusal behaviour, calibrated against oracle and saboteur models. The current model scores 96%; the single failure is a live 3.2x share error that no guardrail detects because the SQL is valid.</li>
               <li>Built an interactive Streamlit dashboard visualizing hiring trends across 124 technologies, revealing an 11-point shift from remote to onsite roles over three years.</li>
-              <li>Integrated a Groq-powered natural language query feature with layered SQL guardrails, then caught and fixed a 3x data accuracy bug in LLM-generated SQL caused by join fan-out.</li>
             </ul>
             <div class="chip-row">
-              <span class="chip">Python</span><span class="chip">SQLAlchemy</span><span class="chip">SQLite</span><span class="chip">Streamlit</span><span class="chip">Groq API</span><span class="chip">Pandas</span><span class="chip">Altair</span>
+              <span class="chip">Python</span><span class="chip">dbt</span><span class="chip">DuckDB</span><span class="chip">SQLAlchemy</span><span class="chip">SQLite</span><span class="chip">Streamlit</span><span class="chip">Groq API</span><span class="chip">Pandas</span><span class="chip">Altair</span>
             </div>
           </div>
           <div class="proj-media">
@@ -538,17 +539,17 @@
               <h3>TrailPack</h3>
               <span class="proj-tag">SaaS</span>
             </div>
-            <span class="proj-date">Mar 2026 – May 2026 · AI-Powered Camping Trip Planner</span>
+            <span class="proj-date">Mar 2026 – Aug 2026 · AI-Powered Camping Trip Planner</span>
             <div class="proj-links">
               <a href="https://github.com/Shrey3008/TrailPack---Smart-Camping-Trip-Planner" target="_blank" rel="noopener">GitHub →</a>
               <a href="https://trailpack-smart-camping.vercel.app" target="_blank" rel="noopener">Live Demo →</a>
               <a href="trailpack-ux.html">Case study →</a>
             </div>
             <ul>
-              <li>Constructed a full-stack SaaS trip planner (Node.js, MongoDB, JavaScript) with JWT auth and role-based access control, reducing unauthorized access by 30%.</li>
+              <li>Constructed a full-stack SaaS trip planner (Node.js, MongoDB, JavaScript) with JWT auth and role-based access control, closing an IDOR across 5 checklist routes and a privilege-escalation path in the admin bootstrap, each pinned shut with regression tests.</li>
               <li>Automated gear recommendations and trip notifications by integrating Groq AI, OpenWeatherMap, and AWS SES, cutting planning time from ~1 hour to under 5 minutes.</li>
               <li>Engineered a scheduler-driven notification system with dedup logic, confirmed across 265+ automated backend tests with zero duplicate sends.</li>
-              <li>Configured Cloudflare deployment with hardened CORS and one-command redeploy scripts, cutting manual setup by 80%.</li>
+              <li>Configured Cloudflare deployment with hardened CORS and a one-command redeploy script, collapsing a multi-step manual release process into a single command.</li>
               <li>Established collaborator infrastructure (shared access, invites, permissions) alongside checklist tracking and a responsive mobile UI.</li>
             </ul>
             <div class="chip-row">
@@ -614,7 +615,7 @@
         <div class="skill-cat reveal">
           <h4>Data &amp; ML</h4>
           <div class="skill-tags">
-            <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Apache Airflow</span><span>ETL Pipelines</span><span>Regex-based Text Parsing</span><span>Data Validation</span><span>Data Quality Checks</span>
+            <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Apache Airflow</span><span>dbt</span><span>DuckDB</span><span>ETL Pipelines</span><span>Dimensional Modeling</span><span>Regex-based Text Parsing</span><span>Data Validation</span><span>Data Quality Checks</span>
           </div>
         </div>
         <div class="skill-cat reveal">
@@ -632,7 +633,7 @@
         <div class="skill-cat reveal">
           <h4>Web, APIs &amp; Security</h4>
           <div class="skill-tags">
-            <span>REST APIs</span><span>Express.js</span><span>JWT Authentication</span><span>LLM Integration/RAG Pipelines</span><span>Groq AI</span><span>Prompt Engineering</span><span>API Security</span><span>SQL Injection Prevention</span><span>Vulnerability Detection</span><span>Access Management</span>
+            <span>REST APIs</span><span>Express.js</span><span>JWT Authentication</span><span>LLM Integration/RAG Pipelines</span><span>Groq AI</span><span>Prompt Engineering</span><span>LLM Evaluation Harnesses</span><span>Regression Gating</span><span>API Security</span><span>SQL Injection Prevention</span><span>Vulnerability Detection</span><span>Access Management</span>
           </div>
         </div>
       </div>
