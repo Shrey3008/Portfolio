@@ -516,7 +516,7 @@
               <a href="https://hn-hiring-dashboard-t65sz95fbuk5vjwzcatmtz.streamlit.app/" target="_blank" rel="noopener">Live Demo →</a>
             </div>
             <ul>
-              <li>Engineered an end-to-end ETL pipeline ingesting ~12,000 unstructured job posts via the Algolia HN API, parsed into a structured schema with 90%+ field extraction coverage on company and work-mode classification.</li>
+              <li>Engineered an end-to-end ETL pipeline ingesting 11,885 unstructured job posts via the Algolia HN API, parsed into a structured schema with 90%+ field extraction coverage on company and work-mode classification.</li>
               <li>Migrated the hand-written transformations into 9 dbt models on DuckDB &mdash; 4 staging views and 5 marts &mdash; covered by 50 automated tests for uniqueness, referential integrity, accepted values and range bounds.</li>
               <li>Integrated a Groq-powered natural language query feature with layered SQL guardrails, then caught and fixed a 3x data accuracy bug in LLM-generated SQL caused by join fan-out &mdash; and encoded it as a dbt test, verified by reintroducing the bug and confirming the test fails on all 3,539 rows.</li>
               <li>Built a 25-case evaluation harness measuring per-category accuracy, latency and refusal behaviour, calibrated against oracle and saboteur models. The current model scores 96%; the single failure is a live 3.2x share error that no guardrail detects because the SQL is valid.</li>
@@ -548,7 +548,7 @@
             <ul>
               <li>Constructed a full-stack SaaS trip planner (Node.js, MongoDB, JavaScript) with JWT auth and role-based access control, closing an IDOR across 5 checklist routes and a privilege-escalation path in the admin bootstrap, each pinned shut with regression tests.</li>
               <li>Automated gear recommendations and trip notifications by integrating Groq AI, OpenWeatherMap, and AWS SES, cutting planning time from ~1 hour to under 5 minutes.</li>
-              <li>Engineered a scheduler-driven notification system with dedup logic, confirmed across 265+ automated backend tests with zero duplicate sends.</li>
+              <li>Engineered a scheduler-driven notification system with dedup logic, confirmed across 680+ automated backend tests run in CI, with zero duplicate sends.</li>
               <li>Configured Cloudflare deployment with hardened CORS and a one-command redeploy script, collapsing a multi-step manual release process into a single command.</li>
               <li>Established collaborator infrastructure (shared access, invites, permissions) alongside checklist tracking and a responsive mobile UI.</li>
             </ul>
@@ -587,7 +587,7 @@
               <li>Automated data pipeline orchestration using Apache Airflow and deployed a production-ready app with live frontend/backend hosting on Vercel.</li>
             </ul>
             <div class="chip-row">
-              <span class="chip">RAG</span><span class="chip">SQL</span><span class="chip">Apache Airflow</span><span class="chip">Vercel</span><span class="chip">Security</span>
+              <span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">PostgreSQL + pgvector</span><span class="chip">RAG</span><span class="chip">SQL</span><span class="chip">Apache Airflow</span><span class="chip">Vercel</span><span class="chip">Security</span>
             </div>
           </div>
           <div class="proj-media">
@@ -609,7 +609,7 @@
         <div class="skill-cat reveal">
           <h4>Languages</h4>
           <div class="skill-tags">
-            <span>Python</span><span>Java</span><span>JavaScript</span><span>Node.js</span><span>Bash</span><span>SQL</span><span>HTML</span><span>CSS</span>
+            <span>Python</span><span>JavaScript</span><span>TypeScript (learning)</span><span>Node.js</span><span>Bash</span><span>SQL</span><span>HTML</span><span>CSS</span>
           </div>
         </div>
         <div class="skill-cat reveal">
@@ -621,7 +621,7 @@
         <div class="skill-cat reveal">
           <h4>Cloud, DevOps &amp; Testing</h4>
           <div class="skill-tags">
-            <span>AWS (S3, SES, IAM)</span><span>Cloudflare</span><span>Render</span><span>Docker</span><span>Git</span><span>GitHub</span><span>CI/CD</span><span>Jest</span><span>Automated Test Suites</span>
+            <span>AWS (S3, SES, IAM)</span><span>Cloudflare</span><span>Render</span><span>Git</span><span>GitHub</span><span>CI/CD</span><span>Jest</span><span>pytest</span><span>Automated Test Suites</span>
           </div>
         </div>
         <div class="skill-cat reveal">
@@ -633,7 +633,7 @@
         <div class="skill-cat reveal">
           <h4>Web, APIs &amp; Security</h4>
           <div class="skill-tags">
-            <span>REST APIs</span><span>Express.js</span><span>JWT Authentication</span><span>LLM Integration/RAG Pipelines</span><span>Groq AI</span><span>Prompt Engineering</span><span>LLM Evaluation Harnesses</span><span>Regression Gating</span><span>API Security</span><span>SQL Injection Prevention</span><span>Vulnerability Detection</span><span>Access Management</span>
+            <span>REST APIs</span><span>FastAPI</span><span>Express.js</span><span>React</span><span>JWT Authentication</span><span>LLM Integration/RAG Pipelines</span><span>Groq AI</span><span>Prompt Engineering</span><span>Claude Code</span><span>LLM Evaluation Harnesses</span><span>Regression Gating</span><span>API Security</span><span>SQL Injection Prevention</span><span>Vulnerability Detection</span><span>Access Management</span>
           </div>
         </div>
       </div>
