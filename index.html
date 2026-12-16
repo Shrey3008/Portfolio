@@ -513,12 +513,13 @@
             <span class="proj-date">Dec 2026 – Present · Dockerized ELT Pipeline, dbt Warehouse &amp; Tableau Dashboard</span>
             <div class="proj-links">
               <a href="https://github.com/Shrey3008/grid-demand-tracker" target="_blank" rel="noopener">GitHub →</a>
+              <a href="https://public.tableau.com/app/profile/shrey.patel8668/viz/grid_demand_tracker/NCGridDemandTracker" target="_blank" rel="noopener">Live Dashboard →</a>
             </div>
             <ul>
               <li>Built a Dockerized ELT pipeline (Docker Compose: Python ingest, PostgreSQL 16, dbt, CSV export) that loads 207,000+ hourly rows of U.S. EIA grid data for Duke Energy's two North Carolina regions since January 2024, with one-command runs via a Makefile.</li>
               <li>Designed incremental, idempotent loads: paginated API calls with retry/backoff, upserts on a composite key, and a 3-day re-pull window because EIA revises recent data.</li>
               <li>Modeled staging views and 3 fact tables plus a region dimension in dbt, guarded by 18 data tests; caught 504 zero-value hours in Duke's own demand forecast and treated them as missing, correcting a region's 2026 forecast error from 9.25% to 3.75%.</li>
-              <li>Built a five-view Tableau dashboard (KPIs, weekly demand trend, generation mix, forecast accuracy, peak-hour heatmap) using LOD expressions and calculated filters for complete periods; demand is up about 2% a year and nuclear supplies roughly half of generation.</li>
+              <li>Published a five-view Tableau Public dashboard (KPIs, weekly demand trend, generation mix, forecast accuracy, peak-hour heatmap) using LOD expressions and calculated filters for complete periods; demand is up about 2% a year and nuclear supplies roughly half of generation.</li>
               <li>Automated a daily refresh with GitHub Actions, plus CI that runs pytest and builds every Docker image on each push.</li>
             </ul>
             <div class="chip-row">
