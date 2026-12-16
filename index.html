@@ -393,6 +393,12 @@
     *{ animation:none !important; transition:none !important; }
     html{ scroll-behavior:auto; }
   }
+  /* ---------- Print (portfolio PDF) ---------- */
+  @media print{
+    .reveal{ opacity:1 !important; transform:none !important; transition:none !important; }
+    header{ position:static !important; }
+    .nav-scrim, .cursor{ display:none !important; }
+  }
 </style>
 </head>
 <body>
